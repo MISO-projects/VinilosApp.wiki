@@ -1,3 +1,4 @@
+# Horarios
 | Horario         | Descripción                          |
 |-----------------|--------------------------------------|
 | Lunes 7pm - 8pm | Reunión semanal de inicio de semana  |
