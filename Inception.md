@@ -24,8 +24,8 @@
 ## Lista de tareas para desarrollar una HU
 
 
-- [ ] Análisis de la tarea a desarrollar
 - [ ] Desarrollo de interfaz gráfica
+- [ ] Conexión de servicios REST
 - [ ] Pruebas unitarias
 - [ ] Pruebas funcionales y/o extremo a extremo
 - [ ] Documentación
