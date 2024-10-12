@@ -16,18 +16,17 @@
 
 | HU   | Nombre                                                 | Pts | Sprint |
 |------|--------------------------------------------------------|-----|--------|
-| HU01 | Consultar catálogo de álbumes                          |     |        |
-| HU02 | Consultar la información detallada de un álbum         |     |        |
-| HU03 | Consultar el listado de artistas                       |     |        |
-| HU04 | Consultar la información detallada de un artista       |     |        |
-| HU05 | Consultar listado de coleccionistas                    |     |        |
-| HU06 | Consultar la información detallada de un coleccionista |     |        |
-| HU07 | Crear un álbum                                         |     |        |
-| HU08 | Asociar tracks con un álbum                            |     |        |
+| HU01 | [Consultar catálogo de álbumes](https://github.com/jhalep-miso/VinilosApp/issues/3)    |     |        |
+| HU02 | [Consultar la información detallada de un álbum](https://github.com/jhalep-miso/VinilosApp/issues/4)      |     |        |
+| HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    |     |        |
+| HU04 | [Consultar la información detallada de un artista](https://github.com/jhalep-miso/VinilosApp/issues/6)    |     |        |
+| HU05 | [Consultar listado de coleccionistas](https://github.com/jhalep-miso/VinilosApp/issues/7)                 |     |        |
+| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) |     |        |
+| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         |     |        |
+| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                           |     |        |
 
 
-## Lista de tareas para desarrollar una HU
-
+## Lista de tareas base para desarrollar una HU
 
 - [ ] Desarrollo de interfaz gráfica
 - [ ] Conexión de servicios REST
