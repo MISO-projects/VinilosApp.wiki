@@ -1,4 +1,4 @@
-# Acta reunión Semana 1 (
+# Acta reunión Semana 1 
 
 Se realizó una primera reunión el día lunes 7 de octubre para definir los acuerdos iniciales pero no se creó una evidencia. Se realizó una segunda reunión el día jueves 12 de octubre una vez revisado el material del curso para la cual se construyó esta acta.
 
