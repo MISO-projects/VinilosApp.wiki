@@ -34,3 +34,8 @@
 - [ ] Pruebas funcionales y/o extremo a extremo
 - [ ] Documentación
 
+## Evidencias Reuniones
+- [Semana 1](reunion-semana-1)
+- [Semana 2](reunion-semana-2)
+
+
