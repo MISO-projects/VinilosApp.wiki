@@ -2,13 +2,14 @@
 | Horario         | Descripción                          |
 |-----------------|--------------------------------------|
 | Lunes 7pm - 8pm | Reunión semanal de inicio de semana  |
+| Jueves 7pm - 8pm | Reunión de control semanal          |
 
 # Acuerdos
 | # | Acuerdo      | 
 |---|--------------|
 | 1 | Todos nos comprometemos a usar Slack como el canal principal de comunicación. Las notificaciones deben revisarse y responderse en un máximo de 24 horas. Se programará una reunión semanal obligatoria todos los lunes a las 7:00 p.m., en la cual se discutirán los avances y se resolverán dudas.                |
 | 2 | Colaboraremos utilizando GitHub para la gestión de versiones y tareas. Cada miembro deberá actualizar sus tareas en el tablero de GitHub al menos dos veces por semana y solicitar revisiones de sus compañeros al finalizar cada tarea importante.                                                                |
-| 3 | Seguiremos estándares mínimos de calidad para el código, tales como realizar revisiones de código para cada pull request .                                                                                                                                                                                         |
+| 3 | Seguiremos estándares mínimos de calidad para el código, tales como realizar revisiones de código para cada pull request.                                                                                                                                                                                         |
 | 4 | Nos comprometemos a cumplir con las tareas asignadas dentro de los plazos establecidos, preferiblemente entre semana y a comunicar cualquier dificultad o retraso de manera oportuna para que el equipo pueda adaptarse.                                                                                           |
 | 5 | Al finalizar la implementación de cada funcionalidad, se deberá grabar un video corto que muestre el funcionamiento del código en acción. El video debe incluir: a) La demostración de la funcionalidad en el emulador. b) Explicación breve del flujo y cómo se cumplen los criterios de aceptación establecidos. |
 
@@ -27,7 +28,7 @@
 
 
 ## Lista de tareas base para desarrollar una HU
-
+Se propone el siguiente listado de actividades para el desarrollo de cada una de las HU que están presentes en el Backlog:
 - [ ] Desarrollo de interfaz gráfica
 - [ ] Conexión de servicios REST
 - [ ] Pruebas unitarias
