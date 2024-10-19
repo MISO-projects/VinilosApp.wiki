@@ -8,8 +8,8 @@ El equipo discutió la organización del tablero del proyecto, incluyendo la asi
 
 ### Siguientes pasos
 
-- Romel y Alejandro: Desarrollar la historia de usuario HU01 (consultar catálogos de álbumes) y crear el inicio del proyecto.
-- Manuel y Juan: Desarrollar la historia de usuario HU02 (consultar información detallada de un álbum).
+- Romel y Alejandro: Asignados al desarrollo de las tareas de historia de usuario HU01 (consultar catálogos de álbumes) y crear el inicio del proyecto.
+- Manuel y Juan: Asignados al desarrollo de las tareas de la historia de usuario HU02 (consultar información detallada de un álbum).
 - Equipo: Esperar la retroalimentación del tutor sobre la entrega de la semana 1 antes de hacer más cambios en el proyecto.
 
 ## Resumen
