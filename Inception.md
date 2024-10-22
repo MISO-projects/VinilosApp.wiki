@@ -4,6 +4,10 @@
 | Lunes 7pm - 8pm | Reunión semanal de inicio de semana  |
 | Jueves 7pm - 8pm | Reunión de control semanal          |
 
+## Evidencias Reuniones
+- [Semana 1](reunion-semana-1)
+- [Semana 2](reunion-semana-2)
+
 # Acuerdos
 | # | Acuerdo      | 
 |---|--------------|
@@ -35,8 +39,4 @@ Se propone el siguiente listado de actividades para el desarrollo de cada una de
 - [ ] Pruebas funcionales y/o extremo a extremo
 - [ ] Documentación
 
-## Evidencias Reuniones
-- [Semana 1](reunion-semana-1)
-- [Semana 2](reunion-semana-2)
-
-
+## [Retrospectiva](Retrospectiva-(Inspection))
