@@ -1,6 +1,6 @@
 ## Sprints de desarrollo
 ### [Inception](Inception)
-*  [Retrospectiva](Retrospectiva-(Inspection))
+*  [Retrospectiva](Retrospectiva-(Inception))
 ### [Sprint 1](Sprint-1)
 ### [Sprint 2](Sprint-2)
 ### [Sprint 3](Sprint-3)
