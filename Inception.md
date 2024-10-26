@@ -39,4 +39,4 @@ Se propone el siguiente listado de actividades para el desarrollo de cada una de
 - [ ] Pruebas funcionales y/o extremo a extremo
 - [ ] Documentación
 
-## [Retrospectiva](Retrospectiva-(Inspection))
+## [Retrospectiva](Retrospectiva-(Inception))
