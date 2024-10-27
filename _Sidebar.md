@@ -1,7 +1,13 @@
 ## Sprints de desarrollo
+
 ### [Inception](Inception)
 *  [Retrospectiva](Retrospectiva-(Inception))
+
 ### [Sprint 1](Sprint-1)
+*  [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
+*  [Estrategia de pruebas](Estrategia-de-pruebas)
+
+
 ### [Sprint 2](Sprint-2)
 ### [Sprint 3](Sprint-3)
 
