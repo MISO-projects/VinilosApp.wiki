@@ -41,6 +41,5 @@ Se propone el siguiente listado de actividades para el desarrollo de cada una de
 
 
 ## [Diseño UX/UI](Diseño-UX-UI)
-Prototipo de UX/UI de calidad wireframe con funcionalidad navegable.
 
 ## [Retrospectiva](Retrospectiva-(Inception))
