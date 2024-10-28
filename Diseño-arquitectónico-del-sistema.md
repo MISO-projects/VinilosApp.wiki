@@ -1,7 +1,8 @@
+# Diagrama de contexto
+![image](https://github.com/user-attachments/assets/54eb01a8-0f96-402f-8ff0-ca8d5ee1ecee)
+
 # Diagrama de clases
-![DiagramaDespliegue - Página 1](https://github.com/user-attachments/assets/da4a666f-c644-4001-bfe3-e0ce008e91e7)
-
-
+![image](https://github.com/user-attachments/assets/cb56a383-751b-4178-87c1-8b932ac9c1e9)
 
 # Diagrama de paquetes
 
