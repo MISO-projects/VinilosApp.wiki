@@ -1,8 +1,11 @@
-# [Backlog de producto](https://github.com/jhalep-miso/VinilosApp/wiki/Inception#Backlog)
-Definición del Backlog general del proyecto para la construcción de un MVP en 3 iteraciones.
-
-# [Diseño UX/UI](Diseño-UX-UI)
-Prototipo de UX/UI de calidad wireframe con funcionalidad navegable.
+# Grupo 3
+## Integrantes
+| Nombre | Correo |
+| ------ | ------ |
+| Jhon Alejandro Peña Téllez | ja.penat1@uniandes.edu.co |
+| Juan Sebastián Vargas Quintero | js.vargasq1@uniandes.edu.co |
+| Manuel Felipe Bejarano Baquero | mf.bejaranob1@uniandes.edu.co |
+| Romel Alejandro Palomino | r.palominoj@uniandes.edu.co |
 
 # [Sprints de desarrollo](https://github.com/jhalep-miso/VinilosApp/wiki#Sprints-de-desarrollo)
 ## [Inception](Inception)
