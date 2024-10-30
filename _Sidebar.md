@@ -1,6 +1,7 @@
 ## Sprints de desarrollo
 
 ### [Inception](Inception)
+*  [Diseño UX/UI](Diseño-UX-UI)
 *  [Retrospectiva](Retrospectiva-(Inception))
 
 ### [Sprint 1](Sprint-1)
