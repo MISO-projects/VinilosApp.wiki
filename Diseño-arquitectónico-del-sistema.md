@@ -5,6 +5,6 @@
 ![image](https://github.com/user-attachments/assets/cb56a383-751b-4178-87c1-8b932ac9c1e9)
 
 # Diagrama de paquetes
-![Diagrama de paquetes](https://github.com/user-attachments/assets/bc1eb89c-bce4-4556-95a9-974c24f42af6)
+![Diagrama de paquetes](https://github.com/user-attachments/assets/51692723-6e80-4cf0-a724-65f587c7be5c)
 
 # Diagrama de componentes
