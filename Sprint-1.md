@@ -2,7 +2,7 @@
 
 ## Evidencias Reuniones
 - [Semana 3](reunion-semana-3)
-- [Semana 4](reunión-semana-4)
+- [Semana 4](reunion-semana-4)
 
 ## [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
 
