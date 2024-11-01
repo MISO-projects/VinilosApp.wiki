@@ -16,3 +16,5 @@
 * [Semana 1](reunion-semana-1)
 * [Semana 2](reunion-semana-2)
 * [Semana 3](reunion-semana-3)
+
+## [Inventario de pruebas](Inventario-de-Pruebas)
