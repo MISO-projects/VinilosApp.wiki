@@ -7,7 +7,7 @@
 ### [Sprint 1](Sprint-1)
 *  [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
 *  [Estrategia de pruebas](Estrategia-de-pruebas)
-
+   * [Inventario de pruebas](Inventario-de-Pruebas)
 
 ### [Sprint 2](Sprint-2)
 ### [Sprint 3](Sprint-3)
@@ -17,5 +17,3 @@
 * [Semana 2](reunion-semana-2)
 * [Semana 3](reunion-semana-3)
 * [Semana 4](reunion-semana-4)
-
-## [Inventario de pruebas](Inventario-de-Pruebas)
