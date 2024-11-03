@@ -9,7 +9,7 @@
 | Alejandro Peña   | Pixel 3a    | Android | 14         | 2220x1080 |
 | Manuel Bejarano  | Pixel 3a    | Android | 14         | 2220x1080 |
 | Romel Palomino   | Pixel 3a    | Android | 14         | 2220x1080 |
-| Sebastián Vargas | Pixel 3a    | Android | 14         | 2220x1080 |
+| Sebastián Vargas | Pixel 8    | Android | 15          | 1080x2400 |
 
 # Escenarios de pruebas ejecutados								
 
