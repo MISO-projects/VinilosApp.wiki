@@ -1,5 +1,5 @@
 ## Estrategia de pruebas
 
-[Estrategia Pruebas v1.pdf](https://github.com/user-attachments/files/17537022/Estrategia.Pruebas.v1.pdf)
+[Estrategia Pruebas v1.pdf](https://github.com/user-attachments/files/17613168/Estrategia.Pruebas.pdf)
 
 ## [Inventario de pruebas](Inventario-de-Pruebas)
