@@ -7,3 +7,5 @@
 ## [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
 
 ## [Estrategia de pruebas](Estrategia-de-pruebas)
+
+## [Retrospectiva](Retrospectiva-(Sprint-1))
