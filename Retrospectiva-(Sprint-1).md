@@ -13,4 +13,9 @@ Es destacable que, a pesar de los desafíos, el equipo ha demostrado una gran ca
 En resumen, el equipo ha logrado avanzar significativamente desde la iteración inception. Sin embargo, aún existen áreas de oportunidad para optimizar los procesos de trabajo y maximizar la eficiencia. Al continuar trabajando en equipo y siguiendo las acciones definidas en ambas retrospectivas, el equipo estará en condiciones de alcanzar los objetivos del proyecto con éxito.
 
 # Accionables
-- Configurar el actions para 
+- Configurar el actions para hacer pruebas de instrumentación.
+- Actualizar el inventario de pruebas.
+- Corregir los issues identificados en la iteración.
+- Realizar micro optimizaciones del performance.
+- Ser más proactivos con la revisión de PRs respecto a tiempo.
+- Mejorar el ritmo de trabajo a lo largo de la semana siendo mas constantes.
