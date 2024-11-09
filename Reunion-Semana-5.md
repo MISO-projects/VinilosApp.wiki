@@ -4,10 +4,10 @@
 El equipo se reunió para discutir la distribución de tareas para la próxima iteración, asignando responsabilidades específicas a cada miembro. Durante la reunión, se evaluaron los aspectos positivos del sprint anterior y se identificaron áreas de mejora, proponiendo acciones futuras para optimizar el rendimiento de desarrollo y otros puntos de documentación como la estrategia de pruebas. Además, se habló sobre temas técnicos como la actualización de diagramas, el uso de caché y la implementación de almacenamiento local.
 
 ## Siguientes pasos
-**Romel:** Crear una nueva tarea llamada "Micro-optimizaciones de performance" y añadirla al tablero.
-**Juan:** Actualizar el diagrama de componentes con los cambios recientes del proyecto.
-**Manuel:** Actualizar el diagrama de paquetes con los cambios recientes del proyecto.
-**Jhon:** Actualizar la estrategia de pruebas para incluir el perfilamiento de la aplicación y los resultados de las pruebas de rendimiento.
+**Romel:** Crear una nueva tarea llamada "Micro-optimizaciones de performance" y añadirla al tablero.  
+**Juan:** Actualizar el diagrama de componentes con los cambios recientes del proyecto.  
+**Manuel:** Actualizar el diagrama de paquetes con los cambios recientes del proyecto.  
+**Jhon:** Actualizar la estrategia de pruebas para incluir el perfilamiento de la aplicación y los resultados de las pruebas de rendimiento.  
 
 ## Resumen
 
