@@ -9,3 +9,4 @@
 ## [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
 
 
+
