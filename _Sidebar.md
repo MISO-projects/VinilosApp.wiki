@@ -11,6 +11,9 @@
 *  [Retrospectiva](Retrospectiva-(Sprint-1))
 
 ### [Sprint 2](Sprint-2)
+*  [Diseño arquitectónico del sistema](Arquitectura-Sprint-2)
+*  [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
+
 ### [Sprint 3](Sprint-3)
 
 ## Reuniones de equipo
