@@ -1,4 +1,4 @@
-## Acta de reunión semana 5
+# Acta reunión semana 5
 
 ## Resumen rápido
 El equipo se reunió para discutir la distribución de tareas para la próxima iteración, asignando responsabilidades específicas a cada miembro. Durante la reunión, se evaluaron los aspectos positivos del sprint anterior y se identificaron áreas de mejora, proponiendo acciones futuras para optimizar el rendimiento de desarrollo y otros puntos de documentación como la estrategia de pruebas. Además, se habló sobre temas técnicos como la actualización de diagramas, el uso de caché y la implementación de almacenamiento local.
