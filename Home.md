@@ -10,5 +10,21 @@
 # [Sprints de desarrollo](https://github.com/jhalep-miso/VinilosApp/wiki#Sprints-de-desarrollo)
 ## [Inception](Inception)
 ## [Sprint 1](Sprint-1)
+| HU   | Nombre                                                 | Estado|
+|------|--------------------------------------------------------|--------|
+| HU01 | [Consultar catálogo de álbumes](https://github.com/jhalep-miso/VinilosApp/issues/3)    | Finalizado|
+| HU02 | [Consultar la información detallada de un álbum](https://github.com/jhalep-miso/VinilosApp/issues/4)  | Finalizado|
+
 ## [Sprint 2](Sprint-2)
+| HU   | Nombre                                                 | Estado |
+|------|--------------------------------------------------------|--------|
+| HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    | Finalizado|
+| HU04 | [Consultar la información detallada de un artista](https://github.com/jhalep-miso/VinilosApp/issues/6)    | Finalizado|
+| HU05 | [Consultar listado de coleccionistas](https://github.com/jhalep-miso/VinilosApp/issues/7)                 | Finalizado  |
+
 ## [Sprint 3](Sprint-3)
+| HU   | Nombre                                                 | Estado |
+|------|--------------------------------------------------------|--------|
+| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | Pendiente    |
+| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         | Pendiente    |
+| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                          | Pendiente    |
