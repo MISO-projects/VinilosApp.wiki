@@ -11,7 +11,7 @@
 ## [Inception](Inception)
 ## [Sprint 1](Sprint-1)
 
-### Historias de usuario del Sprint
+### Historias de usuario del Sprint 1
 | HU   | Nombre                                                 | Estado|
 |------|--------------------------------------------------------|--------|
 | HU01 | [Consultar catálogo de álbumes](https://github.com/jhalep-miso/VinilosApp/issues/3)    | Finalizado|
@@ -19,7 +19,7 @@
 
 ## [Sprint 2](Sprint-2)
 
-### Historias de usuario del Sprint
+### Historias de usuario del Sprint 2
 | HU   | Nombre                                                 | Estado |
 |------|--------------------------------------------------------|--------|
 | HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    | Finalizado|
@@ -28,7 +28,7 @@
 
 ## [Sprint 3](Sprint-3)
 
-### Historias de usuario del Sprint
+### Historias de usuario del Sprint 3
 | HU   | Nombre                                                 | Estado |
 |------|--------------------------------------------------------|--------|
 | HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | Pendiente    |
