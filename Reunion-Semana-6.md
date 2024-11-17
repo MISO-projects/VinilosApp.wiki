@@ -1,4 +1,4 @@
-# Acta reunión semana 6
+## Acta reunión semana 6
 
 ## Resumen rápido
 
