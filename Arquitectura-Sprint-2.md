@@ -8,3 +8,4 @@
 ![Diagrama de paquetes](https://github.com/user-attachments/assets/939d361a-e4c9-4dc7-8843-a8782bae855c)
 
 # Diagrama de componentes
+![Diagrama de componentes](https://github.com/user-attachments/assets/b6dd19e2-d821-49ea-8125-db28b4e63c3f)
