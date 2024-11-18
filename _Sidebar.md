@@ -13,6 +13,8 @@
 ### [Sprint 2](Sprint-2)
 *  [Diseño arquitectónico del sistema](Arquitectura-Sprint-2)
 *  [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
+* [Almacenamiento local con Room](Almacenamiento-local-con-room---SQLite)
+* [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
 
 ### [Sprint 3](Sprint-3)
 
