@@ -15,6 +15,7 @@
 *  [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
 * [Almacenamiento local con Room](Almacenamiento-local-con-room---SQLite)
 * [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
+* [Reporte del perfilamiento de la app](Reporte-del-perfilamiento-de-la-app)
 
 ### [Sprint 3](Sprint-3)
 
