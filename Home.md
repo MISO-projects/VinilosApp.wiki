@@ -17,6 +17,10 @@
 | HU01 | [Consultar catálogo de álbumes](https://github.com/jhalep-miso/VinilosApp/issues/3)    | Finalizado|
 | HU02 | [Consultar la información detallada de un álbum](https://github.com/jhalep-miso/VinilosApp/issues/4)  | Finalizado|
 
+### Burn down chart
+
+![Burn down chart](https://github.com/user-attachments/assets/37e3b3fc-1267-4be8-8cbc-068d21a26c31)
+
 ## [Sprint 2](Sprint-2)
 
 ### Historias de usuario del Sprint 2
