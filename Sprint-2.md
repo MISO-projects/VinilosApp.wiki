@@ -8,5 +8,6 @@
 
 ## [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
 
+## [Almacenamiento local con Room](Almacenamiento-local-con-room---SQLite)
 
 
