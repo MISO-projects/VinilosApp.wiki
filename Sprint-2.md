@@ -10,4 +10,6 @@
 
 ## [Almacenamiento local con Room](Almacenamiento-local-con-room---SQLite)
 
+## [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
+
 
