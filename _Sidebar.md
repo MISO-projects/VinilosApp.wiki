@@ -16,6 +16,7 @@
 * [Almacenamiento local con Room](Almacenamiento-local-con-room---SQLite)
 * [Micro optimizaciones en Kotlin y linting](Micro-optimizaciones-en-Kotlin-y-linting)
 * [Reporte del perfilamiento de la app](Reporte-del-perfilamiento-de-la-app)
+* [Resultado de Pruebas](Resultado-de-Pruebas)
 
 ### [Sprint 3](Sprint-3)
 
