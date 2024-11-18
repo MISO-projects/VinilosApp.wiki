@@ -1,5 +1,5 @@
 ## Estrategia de pruebas
-[Estrategia Pruebas.pdf](https://github.com/user-attachments/files/17792926/Estrategia.Pruebas.pdf)
+[Estrategia Pruebas.pdf](https://github.com/user-attachments/files/17794415/Estrategia.Pruebas.pdf)
 
 ## Inventario de pruebas
 **Aplicación bajo pruebas (APB)**:  VinilosApp 
