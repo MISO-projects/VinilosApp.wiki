@@ -35,6 +35,6 @@
 ### Historias de usuario del Sprint 3
 | HU   | Nombre                                                 | Estado |
 |------|--------------------------------------------------------|--------|
-| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | Pendiente    |
-| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         | Pendiente    |
-| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                          | Pendiente    |
+| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | En Progreso |
+| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         | En Progreso  |
+| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                          | En Progreso    |
