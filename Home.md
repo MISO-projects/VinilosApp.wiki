@@ -19,7 +19,7 @@
 
 ### Burn down chart
 
-![Burn down chart](https://github.com/user-attachments/assets/37e3b3fc-1267-4be8-8cbc-068d21a26c31)
+![Burn down chart sprint 1](https://github.com/user-attachments/assets/37e3b3fc-1267-4be8-8cbc-068d21a26c31)
 
 ## [Sprint 2](Sprint-2)
 
@@ -29,6 +29,10 @@
 | HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    | Finalizado|
 | HU04 | [Consultar la información detallada de un artista](https://github.com/jhalep-miso/VinilosApp/issues/6)    | Finalizado|
 | HU05 | [Consultar listado de coleccionistas](https://github.com/jhalep-miso/VinilosApp/issues/7)                 | Finalizado  |
+
+### Burn down chart
+
+![Burn down chart sprint 2](https://github.com/user-attachments/assets/8d660a97-0c64-433b-b46f-14a174038b83)
 
 ## [Sprint 3](Sprint-3)
 
