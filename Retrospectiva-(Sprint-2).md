@@ -14,4 +14,7 @@ Para mejorar nuestros procesos, hemos propuesto agilizar la revisión de los cam
 - Aplicar microoptimizaciones para todas las HUs
 - Mejorar temas de usabilidad
 - Mejorar el tema deark para la visualización
+- Mejorar/profundizar la revisión de código de los PRs
+- Finalizar los sprints con más tiempo
+- Revisar mas rápido los PRs publicados
 
