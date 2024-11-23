@@ -3,3 +3,7 @@
 ## Evidencias Reuniones
 - [Semana 7](reunion-semana-7)
 - [Semana 8](reunion-semana-8)
+
+## [Diseño arquitectónico del sistema](arquitectura-sprint-3)
+
+## [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
