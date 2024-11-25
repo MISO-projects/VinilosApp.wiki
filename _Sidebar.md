@@ -21,6 +21,11 @@
 
 
 ### [Sprint 3](Sprint-3)
+* [Diseño arquitectónico del sistema](Arquitectura-Sprint-3)
+* [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
+* [Reporte del análisis de accesibilidad](Reporte-del-análisis-de-accesibilidad)
+* [Retrospectiva [PENDIENTE]](Retrospectiva-(Sprint-3))
+
 
 ## Reuniones de equipo
 * [Semana 1](reunion-semana-1)
