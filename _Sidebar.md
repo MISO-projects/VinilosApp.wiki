@@ -25,6 +25,7 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
 * [Reporte del análisis de accesibilidad](Reporte-del-análisis-de-accesibilidad)
 * [Retrospectiva [PENDIENTE]](Retrospectiva-(Sprint-3))
+* [Buenas prácticas](Buenas-prácticas)
 
 
 ## Reuniones de equipo
