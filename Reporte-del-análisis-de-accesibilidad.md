@@ -12,71 +12,147 @@ La relación de contraste del texto del elemento es 1.13. Esta cifra se basa en 
 
 ![screen2](https://github.com/user-attachments/assets/d3829bf6-ac1a-4703-9ba0-b50b4266f6b2)
 
+**Elemento táctil**
 
-Elemento táctil
-com.miso.vinilosapp:id/txtArtistSection
-¿Por qué no agrandas este elemento en el que se puede hacer clic?
+com.miso.vinilosapp:id/txtArtistSection ¿Por qué no agrandas este elemento en el que se puede hacer clic?
 Este elemento tiene una altura de 32dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-Elemento táctil
-com.miso.vinilosapp:id/txtAlbumSection
-¿Por qué no agrandas este elemento en el que se puede hacer clic?
+com.miso.vinilosapp:id/txtAlbumSection ¿Por qué no agrandas este elemento en el que se puede hacer clic?
 Este elemento tiene una altura de 32dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-Elemento táctil
-com.miso.vinilosapp:id/txtCollectorSection
-¿Por qué no agrandas este elemento en el que se puede hacer clic?
+com.miso.vinilosapp:id/txtCollectorSection ¿Por qué no agrandas este elemento en el que se puede hacer clic?
 Este elemento tiene una altura de 32dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-Ajuste de texto
-[66,498][396,894]
-Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+**Ajuste de texto**
+
+[66,498][396,894] Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-Ajuste de texto
-[418,1839][748,2169]
-Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+com.miso.vinilosapp:id/greeting Esta TextView tiene una altura fija y un texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-Contraste del texto
-com.miso.vinilosapp:id/collectorInitials
-¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
-La relación de contraste del texto del elemento es 2.32. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #AAAAAA. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
-
-Contraste del texto
-com.miso.vinilosapp:id/collectorInitials
-¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
-La relación de contraste del texto del elemento es 2.32. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #AAAAAA. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
-
-Ajuste de texto
-com.miso.vinilosapp:id/greeting
-Esta TextView tiene una altura fija y un texto ajustable.
+com.miso.vinilosapp:id/collectorInitials Esta TextView tiene una altura fija y un texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-Ajuste de texto
-com.miso.vinilosapp:id/collectorInitials
-Esta TextView tiene una altura fija y un texto ajustable.
-Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
-
-Ajuste de texto
-com.miso.vinilosapp:id/collectorInitials
-Esta TextView tiene una altura fija y un texto ajustable.
-Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
-
-Ajuste de texto
-[66,1048][891,1685]
-Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+[66,1048][891,1685] Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
 
-Ajuste de texto
-[913,1048][1014,1685]
-Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+**Contraste del texto**
+
+com.miso.vinilosapp:id/collectorInitials ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? La relación de contraste del texto del elemento es 2.32. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #AAAAAA. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
+
+![screen4](https://github.com/user-attachments/assets/a882dfaf-3a1f-4fc3-9ba3-cddaa60cef9b)
+
+**Contraste de la imagen**
+
+[0,102][154,256] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 1.73. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FFB74D. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Contraste del texto**
+
+com.miso.vinilosapp:id/subtitle ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1.73. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FFB74D. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Ajuste de texto**
+
+com.miso.vinilosapp:id/appBarLayout Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
 
-Ajuste de texto
-[66,1839][396,2169]
-Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+![screen3](https://github.com/user-attachments/assets/b33f0928-917d-43b6-844c-779dc2ec67c0)
+
+**Elemento táctil**
+
+com.miso.vinilosapp:id/backBtnArtist ¿Por qué no agrandas este elemento en el que se puede hacer clic?
+El tamaño de este elemento es 32dp x 24dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?
+
+**Contraste de la imagen**
+
+com.miso.vinilosapp:id/backBtnArtist ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 1.13. Esta relación se basa en un color de primer plano estimado de #000000 y un color de fondo estimado de #141218. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+com.miso.vinilosapp:id/imageView_album ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.06. Esta relación se basa en un color de primer plano estimado de #D24531 y un color de fondo estimado de #49454F. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Contraste del texto**
+
+com.miso.vinilosapp:id/artist_albums_title ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? La relación de contraste del texto del elemento es 1.13. Esta cifra se basa en un color de primer plano estimado de #000000 y un color de fondo estimado de #141218. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
+
+com.miso.vinilosapp:id/artist_albums_subtitle ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? La relación de contraste del texto del elemento es 1.13. Esta cifra se basa en un color de primer plano estimado de #000000 y un color de fondo estimado de #141218. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+![screen11](https://github.com/user-attachments/assets/94b36113-9db1-46b8-91b5-69de43266184)
+
+**Contraste de la imagen**
+
+[0,91][1080,1191] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.39. Esta relación se basa en un color de primer plano estimado de #EFF4F4 y un color de fondo estimado de #BB86FC. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+[0,102][154,256] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.65. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #BB86FC. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+com.miso.vinilosapp:id/imageView_album ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.06. Esta relación se basa en un color de primer plano estimado de #D24531 y un color de fondo estimado de #49454F. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Contraste del texto**
+
+com.miso.vinilosapp:id/subtitle ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #BB86FC. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Ajuste de texto**
+
+com.miso.vinilosapp:id/appBarLayout Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+![screen9](https://github.com/user-attachments/assets/bd3f853d-4078-4ee0-93bc-39aefa3733c5)
+
+**Elemento táctil**
+
+com.miso.vinilosapp:id/txtCancionesSection ¿Por qué no agrandas este elemento en el que se puede hacer clic?
+Este elemento tiene una altura de 24dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
+
+com.miso.vinilosapp:id/backBtn ¿Por qué no agrandas este elemento en el que se puede hacer clic?
+El tamaño de este elemento es 24dp x 24dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?
+
+**Contraste de la imagen**
+
+com.miso.vinilosapp:id/backBtn ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 1.13. Esta relación se basa en un color de primer plano estimado de #000000 y un color de fondo estimado de #141218. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
+
+**Ajuste de texto**
+
+[44,1497][457,2060] Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+[934,1497][1036,2060] Este ViewGroup tiene un ancho fijo y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+![screen7](https://github.com/user-attachments/assets/c7ef2b8a-5055-4cc7-8610-6498770f0fa1)
+
+**Contraste de la imagen**
+
+[0,91][1080,1191] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.44. Esta relación se basa en un color de primer plano estimado de #FFF3F3 y un color de fondo estimado de #BB86FC. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+[0,91][1080,1191] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.44. Esta relación se basa en un color de primer plano estimado de #FFF3F3 y un color de fondo estimado de #BB86FC. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+[0,102][154,256] ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2.65. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #BB86FC. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Contraste del texto**
+
+com.miso.vinilosapp:id/collector_collapsing_toolbar_title ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #BB86FC. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
+
+com.miso.vinilosapp:id/collector_collapsing_toolbar_subtitle ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #BB86FC. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Ajuste de texto**
+
+com.miso.vinilosapp:id/textView_collector_initials Esta TextView tiene un tamaño fijo y un texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+com.miso.vinilosapp:id/appBarLayout Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
 
 ### Después
 En esta sección se muestra el resultado del análisis a la aplicación con el AccessibilityScanner después de aplicar las correcciones sugeridas.
