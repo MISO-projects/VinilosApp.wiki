@@ -6,11 +6,10 @@ El equipo discutió problemas de comunicación y técnicos durante el desarrollo
 
 ## Siguientes pasos
 
-**Juan:** Completar el diagrama de componentes incluyendo la parte del coleccionista para el jueves.
-**Manuel:** Finalizar el análisis y correcciones de accesibilidad para el viernes, una vez que el código esté en el repositorio.
-**Romel:** Realizar la reflexión sobre la estimación de la iteración 2 para el jueves.
-**Jhon:**  Finalizar el desarrollo de la HU asociada a la creación "Crear el Album" para el miércoles.
-
+**Juan:** Completar el diagrama de componentes incluyendo la parte del coleccionista para el jueves.  
+**Manuel:** Finalizar el análisis y correcciones de accesibilidad para el viernes, una vez que el código esté en el repositorio.  
+**Romel:** Realizar la reflexión sobre la estimación de la iteración 2 para el jueves.  
+**Jhon:**  Finalizar el desarrollo de la HU asociada a la creación "Crear el Album" para el miércoles.  
  
 ## Resumen
 
