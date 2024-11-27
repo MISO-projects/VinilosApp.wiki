@@ -41,9 +41,6 @@ Durante la primera semana del sprint, nuestro enfoque estuvo en aprender y organ
 
 ### Reflexión sobre la estimación y ejecución
 
-
-Claro, aquí tienes una versión más detallada y extendida de la redacción:
-
 En este sprint, enfrentamos algunos desafíos importantes que impactaron el trabajo y la entrega de resultados. Vimos que la mayor parte de las tareas se dejaron para la última etapa del sprint, lo que resultó en un esfuerzo para el final. Esto generó un ritmo de trabajo poco constante. Teníamos dependencias que no fueron identificadas ni gestionadas de manera oportuna, lo que bloqueó el avance en ciertos momentos. Estos bloqueos limitaron nuestra capacidad de cumplir con el progreso esperado durante la primera mitad del sprint.
 
 Para el próximo sprint:
