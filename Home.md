@@ -31,8 +31,8 @@ Durante la primera semana del sprint, nuestro enfoque estuvo en aprender y organ
 ### Historias de usuario del Sprint 2
 | HU   | Nombre                                                 | Estado |
 |------|--------------------------------------------------------|--------|
-| HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    | Finalizado|
-| HU04 | [Consultar la información detallada de un artista](https://github.com/jhalep-miso/VinilosApp/issues/6)    | Finalizado|
+| HU03 | [Consultar el listado de artistas](https://github.com/jhalep-miso/VinilosApp/issues/5)                    | Finalizado |
+| HU04 | [Consultar la información detallada de un artista](https://github.com/jhalep-miso/VinilosApp/issues/6)    | Finalizado |
 | HU05 | [Consultar listado de coleccionistas](https://github.com/jhalep-miso/VinilosApp/issues/7)                 | Finalizado  |
 
 ### Burn down chart
@@ -55,6 +55,6 @@ Para el próximo sprint:
 ### Historias de usuario del Sprint 3
 | HU   | Nombre                                                 | Estado |
 |------|--------------------------------------------------------|--------|
-| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | En Progreso |
-| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         | En Progreso  |
-| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                          | En Progreso    |
+| HU06 | [Consultar la información detallada de un coleccionista](https://github.com/jhalep-miso/VinilosApp/issues/8) | Finalizado |
+| HU07 | [Crear un álbum](https://github.com/jhalep-miso/VinilosApp/issues/9)                                         | Finalizado |
+| HU08 | [Asociar tracks con un álbum ](https://github.com/jhalep-miso/VinilosApp/issues/10)                          | Finalizado |
