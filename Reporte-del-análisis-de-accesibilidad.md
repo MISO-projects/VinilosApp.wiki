@@ -167,3 +167,6 @@ En esta sección se muestra el resultado del análisis a la aplicación con el '
 ### Después
 En esta sección se muestra el resultado del análisis a la aplicación con el 'Inspect Code' de Lint en el apartado de accesibilidad después de aplicar las correcciones sugeridas.
 
+![After Lint](https://github.com/user-attachments/assets/c1261dc0-f417-4a4c-805a-9017fa583f9a)
+
+Se puede observar que ya no existen advertencias en el apartado de accesibilidad ya que todas fueron corregidas.
