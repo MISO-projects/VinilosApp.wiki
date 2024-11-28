@@ -157,6 +157,24 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es po
 ### Después
 En esta sección se muestra el resultado del análisis a la aplicación con el AccessibilityScanner después de aplicar las correcciones sugeridas.
 
+![screen1](https://github.com/user-attachments/assets/0f911181-3eee-4cdf-a1e0-26f6b53cb495)
+
+![screen2](https://github.com/user-attachments/assets/fbd17365-fb5c-45a6-809d-70826cacec15)
+
+![screen3](https://github.com/user-attachments/assets/07c1012b-c108-495c-9c6b-1a52b501a482)
+
+![screen4](https://github.com/user-attachments/assets/c12fef9c-b87d-4db9-b8ee-feb13033b9d7)
+
+![screen5](https://github.com/user-attachments/assets/695d0cce-5786-459d-85d0-09bda73bd792)
+
+![screen7](https://github.com/user-attachments/assets/27f6c6e3-cdc0-44a6-8d5f-9296074b84ba)
+
+![screen9](https://github.com/user-attachments/assets/eefda7f0-d106-4903-9f3c-ea3d7d1df90f)
+
+![screen10](https://github.com/user-attachments/assets/cd94147e-3615-42ef-8da1-75865e5252dc)
+
+Como se puede observar el AccessibilityScanner nos brindó muy pocas sugerencias comparando con el análisis antes de hacer las correcciones. Las dos sugerencias que se mantienen tienen que ver con la relación de contraste entre la imagen del álbum "Buscando América" y el fondo negro del tema oscuro, está relación de contraste no puede ser modificada porque es una imagen que es información almacenada para el álbum y viene desde el backend.
+
 ## Análisis con Lint de Android Studio.
 
 ### Antes
