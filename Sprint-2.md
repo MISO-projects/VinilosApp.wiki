@@ -16,4 +16,6 @@
 
 ## [Resultado de Pruebas](Resultado-de-Pruebas)
 
+## [Retrospectiva](Retrospectiva-(Sprint-2))
+
 
