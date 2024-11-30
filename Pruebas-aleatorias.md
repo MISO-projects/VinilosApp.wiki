@@ -1,1 +1,49 @@
 # Pruebas aleatorias
+Se diseña un test de pruebas aleatorias que se encarga de realizar taps sobre la aplicación. Este se diseña tal que cuando encuentre algun error en la aplicación tenga la posibilidad de tomar un Screenshot de la aplicación y lanzar un log para su respectiva revisión.
+
+## Implementación de la prueba
+Podemos encontrar el test unitario en la siguiente ruta.
+
+> **VinilosApp/app/src**
+>> **androidTest**
+>>> **java**
+>>>> **com/miso/vinilosapp**
+>>>>> **monkeyTesting**
+>>>>>> **MonkeyTest.kt**
+
+## Codigo fuente
+La idea central del codigo consiste en generar un número aleatorio, el cual determinara la acción a realizar. En esta primera versión se contempla el tap en una parte aleatoria de la pantalla (95%) y la acción de regresar de la vista (5%). Esta segunda acción es omitida si la prueba está siendo ejecutada en la vista inicial, así no salirse de la app.   
+
+![image](https://github.com/user-attachments/assets/55ca3651-542b-423e-ac1c-87a6009b11ca)
+
+## Captura del error
+El test cuando encuentra un error lanza un log de tipo Error y toma un screenshot de la vista para ser analizado.
+
+Los screnshots son almacenados en la memoria interna del dispositivo sobre la siguiente ruta.
+> /
+>> sdcard
+>>> Pictures
+>>>> screenshots
+
+Un ejemplo del screenshot es el siguiente.
+
+
+
+
+
+Un ejemplo del log lanzado al momento del error es el siguiente.
+```
+...
+2024-11-29 23:29:55.335 11238-11269 MonkeyTest              com.miso.vinilosapp                  E  (101:) Error tapping (634, 4) on screen: java.lang.IllegalArgumentException: Targeted input event injection from pid 11238 was not directed at a window owned by uid 10315.
+2024-11-29 23:29:55.336 11238-11269 UiDevice                com.miso.vinilosapp                  D  Taking screenshot (scale=1.000000, quality=90) and storing at /sdcard/Pictures/screenshots/error_tap_101.png.
+2024-11-29 23:29:55.530 11238-11269 MonkeyTest              com.miso.vinilosapp                  D  Screenshot captured: /sdcard/Pictures/screenshots/error_tap_101.png
+2024-11-29 23:29:55.530 11238-11269 System.err              com.miso.vinilosapp                  W  java.lang.IllegalArgumentException: Targeted input event injection from pid 11238 was not directed at a window owned by uid 10315.
+2024-11-29 23:29:55.530 11238-11269 System.err              com.miso.vinilosapp                  W  	at android.os.Parcel.createExceptionOrNull(Parcel.java:3246)
+2024-11-29 23:29:55.530 11238-11269 System.err              com.miso.vinilosapp                  W  	at android.os.Parcel.createException(Parcel.java:3226)  
+...
+```
+
+## Demostración de la interacción de la prueba
+El siguiente video es un ejemplo de como se ejecuta la prueba.
+https://github.com/user-attachments/assets/373aa8eb-1a0f-47a0-bf3c-fc8cf6d36878
+
