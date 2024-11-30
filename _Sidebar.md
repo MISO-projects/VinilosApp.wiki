@@ -24,7 +24,7 @@
 * [Diseño arquitectónico del sistema](Arquitectura-Sprint-3)
 * [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
 * [Pruebas aleatorias](Pruebas-aleatorias)
-* [Pruebas exploratorias](Pruebas-exploratorias
+* [Pruebas exploratorias](Pruebas-exploratorias)
 * [Reporte del análisis de accesibilidad](Reporte-del-análisis-de-accesibilidad)
 * [Buenas prácticas](Buenas-prácticas)
 * [Retrospectiva](Retrospectiva-(Sprint-3))
