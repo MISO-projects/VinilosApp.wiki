@@ -1,5 +1,3 @@
-# Pruebas exploratorias
-
 Se realizaron pruebas exploratorias utilizando Prueba Robo en Firebase Test Lab. Esta prueba se realizó con un dispositivo Pixel 5 con nivel de API 30. A continuación se muestran los resultados del reporte de la ejecución:
 
 Se identificó el uso de una interfaz no perteneciente al APK, lo cual se explica por el uso del API 21 seleccionada para el proyecto y poder soportar un amplio rango dispositivos desde Android Lollipop. 
