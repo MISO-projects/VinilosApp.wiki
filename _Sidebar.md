@@ -37,3 +37,9 @@
 * [Semana 6](reunion-semana-6)
 * [Semana 7](reunion-semana-7)
 * [Semana 8](reunion-semana-8)
+
+## Retrospectivas
+* [Sprint 1](Retrospectiva-(Sprint-1))
+* [Sprint 2](Retrospectiva-(Sprint-2))
+* [Sprint 3](Retrospectiva-(Sprint-3))
+
