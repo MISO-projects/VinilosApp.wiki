@@ -44,6 +44,10 @@ Un ejemplo del log lanzado al momento del error es el siguiente.
 ```
 
 ## Demostración de la interacción de la prueba
-El siguiente video es un ejemplo de como se ejecuta la prueba.
-https://github.com/user-attachments/assets/373aa8eb-1a0f-47a0-bf3c-fc8cf6d36878
+El siguiente video es un ejemplo de como se ejecuta la prueba.  
+
+https://github.com/user-attachments/assets/ea242d3e-faa6-482f-a8e0-be9f47e226ad
+
+
+
 
