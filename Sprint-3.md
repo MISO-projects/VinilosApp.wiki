@@ -8,6 +8,11 @@
 
 ## [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
 
+### [Pruebas aleatorias](Pruebas-aleatorias)
+
+### [Pruebas exploratorias](Pruebas-exploratorias)
+
+
 ## [Reporte del análisis de accesibilidad](Reporte-del-análisis-de-accesibilidad)
 
 ## [Buenas prácticas](Buenas-prácticas)
