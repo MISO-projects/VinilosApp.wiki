@@ -13,11 +13,36 @@ Se realiza la ejecución de la prueba aleatoria con un total de **1000 interacci
 Al hacer el análisis de los errores encontrados el 100% de reportes fueron falsos positivos correspondientes al error `(711:) Error tapping (710, 61) on screen: java.lang.IllegalArgumentException: Targeted input event injection from pid 11238 was not directed at a window owned by uid 10315.`.
 Este error se debe a que el tap que se está haciendo está por fuera de la aplicación, por ejemplo la barra de notificaciones. 
 
+Podemos apreciar que para estos escenarios los logs son prácticamente iguales y además los screenshots son del siguiente tipo:
+
+<img src="https://github.com/user-attachments/assets/35178cd2-ab38-47b6-920a-cc3f10c8676d" alt="error_tap_494" width="300">  
+
+<img src="https://github.com/user-attachments/assets/6738728f-38b5-4959-a145-9bbbfdadfa01" alt="error_tap_884" width="300">  
+
+<img src="https://github.com/user-attachments/assets/d5409fd9-1d51-4a4e-92da-7f290730b027" alt="error_tap_950" width="300">  
+
+![image](https://github.com/user-attachments/assets/9dab0bc3-78fb-4e8f-a4cb-44456ce5c5cc)
+
+Estos no nos dan mucho valor.
+
 ### Prueba 2
-Se hace una segunda prueba ignorando el error anteriormente conocido por dar tap fuera de la aplicación obteniendo la siguiente información:
+Se hace una segunda prueba ignorando el error anteriormente conocido por dar tap fuera de la aplicación, obteniendo la siguiente información:
 
 * **Cantidad de acciones:** 1000 acciones  
-* **Errores reportados:** 128 reportes  
+* **Errores reportados:** 0 reportes  
+
+El resultado de la prueba fue exitoso y tardo un total de 6 minutos y 36 segundos.  
+  
+![image](https://github.com/user-attachments/assets/8693dead-db14-496f-9d2e-6ded9831946e)  
+
+El resultado de la carpeta fue vacío si omitíamos los errores de la prueba 1.  
+  
+![screenshots_device](https://github.com/user-attachments/assets/33423a6f-1488-45a4-aca7-d913fb8469e0)  
+
+### Conclusión
+El resultado de la prueba 1 tiene muchos falsos positivos, pero en la prueba 2 tenemos un total de 0 reportes. Esto nos quiere decir que la aplicación en estas dos ejecuciones no obtuvo ningún tipo de Crash y en su recorrido logro pasar por diferentes pantallas de la aplicación.
+
+Por ende podemos decir que la prueba fue exitosa después de descartar los reportes de la prueba 1. Sin embargo, esto nos muestra la oportunidad de mejora para mitigar aún más estos escenarios. Otro punto a trabajar para otra iteración sería el incremento de acciones para la aplicación, como por ejemplo los scrolls horizontales y verticales.
 
 
 ## Implementación de la prueba
