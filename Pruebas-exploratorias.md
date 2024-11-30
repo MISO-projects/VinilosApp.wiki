@@ -25,4 +25,4 @@ Respecto al apartado de accesibilidad se identificaron 25 problemas:
 
 ![accesibilidad](https://github.com/user-attachments/assets/a5881086-1b64-4fed-bdb3-bdd5c5735c43)
 
-Se agregaron en el tablero los issues asociados a los 4 tipos de problemas encontrados
+Se agregaron en el [tablero](https://github.com/orgs/MISO-projects/projects/3) los issues asociados a los 4 tipos de problemas encontrados
