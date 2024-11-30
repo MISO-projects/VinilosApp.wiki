@@ -11,12 +11,12 @@ Podemos encontrar el test unitario en la siguiente ruta.
 >>>>> **monkeyTesting**
 >>>>>> **MonkeyTest.kt**
 
-## Codigo fuente
+### Codigo fuente
 La idea central del codigo consiste en generar un número aleatorio, el cual determinara la acción a realizar. En esta primera versión se contempla el tap en una parte aleatoria de la pantalla (95%) y la acción de regresar de la vista (5%). Esta segunda acción es omitida si la prueba está siendo ejecutada en la vista inicial, así no salirse de la app.   
 
 ![image](https://github.com/user-attachments/assets/55ca3651-542b-423e-ac1c-87a6009b11ca)
 
-## Captura del error
+### Captura del error
 El test cuando encuentra un error lanza un log de tipo Error y toma un screenshot de la vista para ser analizado.
 
 Los screnshots son almacenados en la memoria interna del dispositivo sobre la siguiente ruta.
@@ -25,11 +25,10 @@ Los screnshots son almacenados en la memoria interna del dispositivo sobre la si
 >>> Pictures
 >>>> screenshots
 
-Un ejemplo del screenshot es el siguiente.
+Un ejemplo del screenshot es el siguiente.  
 
-
-
-
+<img src="https://github.com/user-attachments/assets/f1d0bd5f-f970-458a-b671-dad01b8a8b9a" width="300">
+  
 
 Un ejemplo del log lanzado al momento del error es el siguiente.
 ```
@@ -47,6 +46,13 @@ Un ejemplo del log lanzado al momento del error es el siguiente.
 El siguiente video es un ejemplo de como se ejecuta la prueba.  
 
 https://github.com/user-attachments/assets/ea242d3e-faa6-482f-a8e0-be9f47e226ad
+
+## Ejecución de la prueba
+Se realiza la ejecución de la prueba aleatoria con un total de **1000 interacciones** de las cuales se puede destacar lo siguiente:
+
+**Cantidad de acciones:** 1000
+**Errores reportados:** 128
+
 
 
 
