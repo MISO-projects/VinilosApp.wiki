@@ -1,6 +1,25 @@
 # Pruebas aleatorias
 Se diseña un test de pruebas aleatorias que se encarga de realizar taps sobre la aplicación. Este se diseña tal que cuando encuentre algun error en la aplicación tenga la posibilidad de tomar un Screenshot de la aplicación y lanzar un log para su respectiva revisión.
 
+
+## Ejecución de la prueba
+
+### Prueba 1
+Se realiza la ejecución de la prueba aleatoria con un total de **1000 interacciones** de las cuales se puede destacar lo siguiente:
+
+* **Cantidad de acciones:** 1000 acciones  
+* **Errores reportados:** 128 reportes  
+
+Al hacer el análisis de los errores encontrados el 100% de reportes fueron falsos positivos correspondientes al error `(711:) Error tapping (710, 61) on screen: java.lang.IllegalArgumentException: Targeted input event injection from pid 11238 was not directed at a window owned by uid 10315.`.
+Este error se debe a que el tap que se está haciendo está por fuera de la aplicación, por ejemplo la barra de notificaciones. 
+
+### Prueba 2
+Se hace una segunda prueba ignorando el error anteriormente conocido por dar tap fuera de la aplicación obteniendo la siguiente información:
+
+* **Cantidad de acciones:** 1000 acciones  
+* **Errores reportados:** 128 reportes  
+
+
 ## Implementación de la prueba
 Podemos encontrar el test unitario en la siguiente ruta.
 
@@ -46,13 +65,6 @@ Un ejemplo del log lanzado al momento del error es el siguiente.
 El siguiente video es un ejemplo de como se ejecuta la prueba.  
 
 https://github.com/user-attachments/assets/ea242d3e-faa6-482f-a8e0-be9f47e226ad
-
-## Ejecución de la prueba
-Se realiza la ejecución de la prueba aleatoria con un total de **1000 interacciones** de las cuales se puede destacar lo siguiente:
-
-**Cantidad de acciones:** 1000
-**Errores reportados:** 128
-
 
 
 
