@@ -15,12 +15,13 @@ Este error se debe a que el tap que se está haciendo está por fuera de la apli
 
 Podemos apreciar que para estos escenarios los logs son prácticamente iguales y además los screenshots son del siguiente tipo:
 
-<img src="https://github.com/user-attachments/assets/35178cd2-ab38-47b6-920a-cc3f10c8676d" alt="error_tap_494" width="300">  
-
-<img src="https://github.com/user-attachments/assets/6738728f-38b5-4959-a145-9bbbfdadfa01" alt="error_tap_884" width="300">  
-
-<img src="https://github.com/user-attachments/assets/d5409fd9-1d51-4a4e-92da-7f290730b027" alt="error_tap_950" width="300">  
-
+<img src="https://github.com/user-attachments/assets/35178cd2-ab38-47b6-920a-cc3f10c8676d" alt="error_tap_494" width="300">   
+  
+<img src="https://github.com/user-attachments/assets/6738728f-38b5-4959-a145-9bbbfdadfa01" alt="error_tap_884" width="300">   
+  
+<img src="https://github.com/user-attachments/assets/d5409fd9-1d51-4a4e-92da-7f290730b027" alt="error_tap_950" width="300">   
+  
+El resultado final de la prueba nos dejó diferentes screenshots de falsos positivos.
 ![image](https://github.com/user-attachments/assets/9dab0bc3-78fb-4e8f-a4cb-44456ce5c5cc)
 
 Estos no nos dan mucho valor.
